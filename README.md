@@ -3,6 +3,8 @@
 [![CI](https://github.com/RumenDamyanov/php-langid/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/php-langid/actions/workflows/ci.yml)
 [![Analyze](https://github.com/RumenDamyanov/php-langid/actions/workflows/analyze.yml/badge.svg)](https://github.com/RumenDamyanov/php-langid/actions/workflows/analyze.yml)
 [![Style](https://github.com/RumenDamyanov/php-langid/actions/workflows/style.yml/badge.svg)](https://github.com/RumenDamyanov/php-langid/actions/workflows/style.yml)
+[![CodeQL](https://github.com/RumenDamyanov/php-langid/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/RumenDamyanov/php-langid/actions/workflows/github-code-scanning/codeql)
+[![Dependabot](https://github.com/RumenDamyanov/php-langid/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/RumenDamyanov/php-langid/actions/workflows/dependabot/dependabot-updates)
 [![codecov](https://codecov.io/gh/RumenDamyanov/php-langid/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/php-langid)
 
 Identify the language of a text. A document that is clearly one language returns that language. When the leading languages are too close, the result is the distribution, with each language and its share.
