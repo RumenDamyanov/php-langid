@@ -47,10 +47,7 @@ final class TextFile
             throw new LangidException('File cannot be read: ' . $path, LangidException::UNREADABLE);
         }
         $size = filesize($path);
-        if ($size === false) {
-            throw new LangidException('File cannot be read: ' . $path, LangidException::UNREADABLE);
-        }
-        if ($size > $maxBytes) {
+        if (is_int($size) && $size > $maxBytes) {
             throw new LangidException(
                 'File is ' . $size . ' bytes; the limit is ' . $maxBytes . '.',
                 LangidException::FILE_TOO_LARGE,
@@ -202,12 +199,12 @@ final class TextFile
 
     private function decodeUtf16(string $bytes, string $encoding): string
     {
-        $text = mb_convert_encoding($bytes, 'UTF-8', $encoding);
-        if (!is_string($text) || !mb_check_encoding($text, 'UTF-8')) {
+        if (strlen($bytes) % 2 !== 0) {
             throw new LangidException('Text is not valid UTF-8.', LangidException::INVALID_ENCODING);
         }
+        $text = mb_convert_encoding($bytes, 'UTF-8', $encoding);
 
-        return $text;
+        return is_string($text) ? $text : '';
     }
 
     private function looksLikeMarkup(string $text, ?string $extension): bool

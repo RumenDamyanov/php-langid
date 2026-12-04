@@ -358,10 +358,7 @@ final class Engine
         foreach ($words as $word) {
             $length = mb_strlen($word[0], 'UTF-8');
             for ($index = 0; $index < $length; $index++) {
-                $cp = mb_ord(mb_substr($word[0], $index, 1, 'UTF-8'), 'UTF-8');
-                if (!is_int($cp)) {
-                    continue;
-                }
+                $cp = mb_ord(mb_substr($word[0], $index, 1, 'UTF-8'), 'UTF-8') ?: 0;
                 $script = $this->scriptOf($cp);
                 if ($script === null) {
                     continue;
@@ -472,10 +469,7 @@ final class Engine
         $current = '';
         $sentence = false;
         foreach (mb_str_split($folded, 1, 'UTF-8') as $ch) {
-            $cp = mb_ord($ch, 'UTF-8');
-            if (!is_int($cp)) {
-                continue;
-            }
+            $cp = mb_ord($ch, 'UTF-8') ?: 0;
             if ($this->scriptOf($cp) !== null || ($current !== '' && $this->isMark($cp))) {
                 $current .= $ch;
                 continue;
@@ -500,16 +494,10 @@ final class Engine
 
     private function fold(string $text): string
     {
-        $normalized = \Normalizer::normalize($text, \Normalizer::FORM_C);
-        if (!is_string($normalized)) {
-            throw new LangidException('Text is not valid UTF-8.', LangidException::INVALID_ENCODING);
-        }
+        $normalized = \Normalizer::normalize($text, \Normalizer::FORM_C) ?: $text;
         $out = '';
         foreach (mb_str_split($normalized, 1, 'UTF-8') as $ch) {
-            $cp = mb_ord($ch, 'UTF-8');
-            if (!is_int($cp)) {
-                continue;
-            }
+            $cp = mb_ord($ch, 'UTF-8') ?: 0;
             $mapped = $this->casefold[$cp] ?? $cp;
             if ($mapped === $cp) {
                 $out .= $ch;
