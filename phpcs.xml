@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<ruleset name="PHP Langid">
+    <description>Coding standards for the PHP langid package</description>
+
+    <arg value="p"/>
+    <arg name="colors"/>
+    <arg value="s"/>
+
+    <file>src</file>
+    <file>tests</file>
+
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <exclude-pattern>*/build/*</exclude-pattern>
+
+    <rule ref="PSR12">
+        <exclude name="Generic.Files.LineLength"/>
+    </rule>
+</ruleset>
