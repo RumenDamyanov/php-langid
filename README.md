@@ -154,7 +154,15 @@ composer style
 composer quality
 ```
 
-Guides live in the project wiki. `wiki/scripts/update-wiki.sh` checks the local pages.
+## Guides
+
+Longer examples are published on the project wiki:
+
+- [Examples](https://github.com/RumenDamyanov/php-langid/wiki/Examples) — index modes, a directory report, HTML, an allow-list, basis points, and a wider margin
+- [Configuration](https://github.com/RumenDamyanov/php-langid/wiki/Configuration)
+- [Files](https://github.com/RumenDamyanov/php-langid/wiki/Files)
+- [Mixed-Language](https://github.com/RumenDamyanov/php-langid/wiki/Mixed-Language)
+- [Quick-Start](https://github.com/RumenDamyanov/php-langid/wiki/Quick-Start)
 
 ## License
 
