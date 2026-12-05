@@ -166,6 +166,10 @@ Longer examples are published on the project wiki:
 - [Mixed-Language](https://github.com/RumenDamyanov/php-langid/wiki/Mixed-Language)
 - [Quick-Start](https://github.com/RumenDamyanov/php-langid/wiki/Quick-Start)
 
+## Funding
+
+[![Donate using Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/RumenX/donate)
+
 ## License
 
 MIT. See [LICENSE.md](LICENSE.md).

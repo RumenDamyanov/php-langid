@@ -25,6 +25,12 @@
         "source": "https://github.com/RumenDamyanov/php-langid",
         "wiki": "https://github.com/RumenDamyanov/php-langid/wiki"
     },
+    "funding": [
+        {
+            "type": "liberapay",
+            "url": "https://liberapay.com/RumenX"
+        }
+    ],
     "require": {
         "php": ">=8.3",
         "ext-intl": "*",
