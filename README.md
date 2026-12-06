@@ -9,14 +9,15 @@
 
 Identify the language of a text. A document that is clearly one language returns that language. When the leading languages are too close, the result is the distribution, with each language and its share.
 
-The Rust crate with the same thresholds, profiles, and result rules is [rumenx-langid](https://github.com/RumenDamyanov/rust-langid).
+The Rust crate and the Go module with the same thresholds, profiles, and result rules are [rumenx-langid](https://github.com/RumenDamyanov/rust-langid) and [go-langid](https://github.com/RumenDamyanov/go-langid).
 
 ## Part of the langid family
 
+- **[go-langid](https://github.com/RumenDamyanov/go-langid)** — Go 1.25+
 - **[php-langid](https://github.com/RumenDamyanov/php-langid)** — PHP 8.3+ (this package)
 - **[rust-langid](https://github.com/RumenDamyanov/rust-langid)** — Rust crate
 
-Composer name: `rumenx/php-langid`. Crate name: `rumenx-langid`.
+Composer name: `rumenx/php-langid`. Crate name: `rumenx-langid`. Module path: `go.rumenx.com/langid`.
 
 ## What it measures
 
