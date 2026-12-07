@@ -64,9 +64,6 @@ describe('coverage of scoring edges', function () {
         $trigrams = new ReflectionMethod(Engine::class, 'trigramCounts');
         $script = new ReflectionMethod(Engine::class, 'majorityScript');
         $allocate = new ReflectionMethod(Engine::class, 'allocate');
-        $trigrams->setAccessible(true);
-        $script->setAccessible(true);
-        $allocate->setAccessible(true);
 
         expect($trigrams->invoke($engine, [['', false]]))->toBe([]);
         expect($script->invoke($engine, [["\u{0301}", false]]))->toBeNull();
@@ -165,8 +162,6 @@ describe('coverage of file and markup edges', function () {
     it('reports a missing profile file and skips a blank case-fold row', function () {
         $profiles = new ReflectionMethod(Profiles::class, 'readProfiles');
         $casefold = new ReflectionMethod(Profiles::class, 'readCasefold');
-        $profiles->setAccessible(true);
-        $casefold->setAccessible(true);
         $blank = sys_get_temp_dir() . '/langid-casefold-' . bin2hex(random_bytes(3)) . '.tsv';
         file_put_contents($blank, "\n0041\t0061\n");
 

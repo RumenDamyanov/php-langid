@@ -4,9 +4,10 @@
 
 | Version | PHP | Supported |
 | --- | --- | --- |
+| 0.2.x | 8.4+ | Yes |
 | 0.1.x | 8.3+ | Yes |
 
-Use a patched PHP build. PHP2Shell ([CVE-2026-109618](https://www.cve.org/CVERecord?id=CVE-2026-109618), [CVE-2026-109619](https://www.cve.org/CVERecord?id=CVE-2026-109619)) is in the PHP engine. This library cannot patch it. Run PHP **8.5.12+**, **8.4.27+**, or **8.3.36+**.
+Use a patched PHP build. PHP2Shell ([CVE-2026-109618](https://www.cve.org/CVERecord?id=CVE-2026-109618), [CVE-2026-109619](https://www.cve.org/CVERecord?id=CVE-2026-109619)) is in the PHP engine. This library cannot patch it. Run PHP **8.6.0+**, **8.5.12+**, **8.4.27+**, or **8.3.36+**.
 
 ## What this library reads
 

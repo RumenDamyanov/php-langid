@@ -14,10 +14,21 @@ The Rust crate and the Go module with the same thresholds, profiles, and result 
 ## Part of the langid family
 
 - **[go-langid](https://github.com/RumenDamyanov/go-langid)** — Go 1.25+
-- **[php-langid](https://github.com/RumenDamyanov/php-langid)** — PHP 8.3+ (this package)
+- **[php-langid](https://github.com/RumenDamyanov/php-langid)** — PHP 8.4+ (this package)
 - **[rust-langid](https://github.com/RumenDamyanov/rust-langid)** — Rust crate
 
 Composer name: `rumenx/php-langid`. Crate name: `rumenx-langid`. Module path: `go.rumenx.com/langid`.
+
+## Recommended projects
+
+- [php-assign](https://github.com/RumenDamyanov/php-assign) — linear assignment for rectangular cost tables
+- [php-calendar](https://github.com/RumenDamyanov/php-calendar) — RFC 5545 calendar files
+- [php-chatbot](https://github.com/RumenDamyanov/php-chatbot) — AI chat completions
+- [php-feed](https://github.com/RumenDamyanov/php-feed) — RSS, Atom, and JSON Feed
+- [php-geolocation](https://github.com/RumenDamyanov/php-geolocation) — Cloudflare visitor country and language
+- [php-seo](https://github.com/RumenDamyanov/php-seo) — meta tags, structured data, and SEO helpers
+- [php-sitemap](https://github.com/RumenDamyanov/php-sitemap) — XML, HTML, text, and Google News sitemaps
+- [php-vcard](https://github.com/RumenDamyanov/php-vcard) — vCard contact files
 
 ## What it measures
 
@@ -29,7 +40,7 @@ Profiles for 52 languages are built from public-domain Universal Declaration of 
 
 ## Installation
 
-Requires **PHP 8.3** or newer, with the `intl` and `mbstring` extensions.
+Requires **PHP 8.4** or newer, with the `intl` and `mbstring` extensions.
 
 ```bash
 composer require rumenx/php-langid
